@@ -5,7 +5,7 @@ A multi-component React app built with Vite that renders a grid of team member p
 ##  Live Demo
 [View Live App]https://team-directory-sigma.vercel.app/ 
 
-## 📋 Features
+##  Features
 - Displays 7 team member profile cards (name, role, age, location, skills)
 - Admin badge shown conditionally for admin members
 - Skill badges rendered dynamically for each member

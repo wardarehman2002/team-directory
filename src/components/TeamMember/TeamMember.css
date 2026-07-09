@@ -1,0 +1,56 @@
+.member-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.member-name {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.admin-badge {
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid #fcd34d;
+}
+
+.member-role {
+  margin: 4px 0 2px;
+  color: #6366f1;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.member-meta {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.skills-list {
+  margin-bottom: 12px;
+}
+
+.follow-btn {
+  background-color: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.follow-btn:hover {
+  background-color: #4338ca;
+}
